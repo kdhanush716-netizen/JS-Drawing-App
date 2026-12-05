@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 { color: #333; margin-top: 0; }
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.toolbar button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #4a6cf7;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toolbar button:hover { background: #3553d6; }
+.toolbar button.active { background: #1c2e8a; }
+
+.toolbar label { font-size: 14px; color: #333; }
+
+canvas {
+  max-width: 100%;
+  background: #fff;
+  border: 2px solid #333;
+  border-radius: 6px;
+  cursor: crosshair;
+  touch-action: none; /* stops page scrolling while drawing on touch screens */
+}
